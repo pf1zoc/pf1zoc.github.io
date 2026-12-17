@@ -1,0 +1,7 @@
+PF1Zoc - come usarlo
+1. Apri index.html con un doppio clic per vedere il sito sul tuo PC.
+2. Aggiungi i prodotti modificando prodotti.js.
+3. PDF piccoli: mettili nella cartella "file". EXE e APK: caricali in GitHub Releases e copia il link.
+4. Su GitHub crea l'account "pf1zoc" e un repository pubblico chiamato "pf1zoc.github.io".
+5. Carica nel repository il CONTENUTO di questa cartella (index.html deve stare in cima).
+6. Dopo qualche minuto il sito è su https://pf1zoc.github.io
